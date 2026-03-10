@@ -1,0 +1,38 @@
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+
+# Node.js (if used in future)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build Files (if used in future)
+dist/
+build/
+.cache/
+
+# Environment Variables
+.env
+.env.local
+.env.production
+
+# Backup Files
+*.bak
+*.backup
+
+# Cache
+*.cache
